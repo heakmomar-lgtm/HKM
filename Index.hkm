@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>أداة تحويل الأفكار لمحتوى</title>
+</head>
+<body>
+  <h1>أدخل فكرتك</h1>
+  <textarea id="ideaInput" placeholder="اكتب فكرتك هنا..."></textarea>
+  <button id="generateBtn">تحويل لمحتوى</button>
+  <div id="output"></div>
+</body>
+</html>
